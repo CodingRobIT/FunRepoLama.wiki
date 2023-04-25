@@ -1,4 +1,3 @@
-Welcome to the FunRepoLama wiki!
 Schön ist das Lama nicht,
 mal sehen ob es zu uns spricht,
 zuhören ist da Pflicht,
