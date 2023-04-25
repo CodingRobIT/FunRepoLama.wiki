@@ -1,4 +1,7 @@
 Welcome to the FunRepoLama wiki!
+![image](https://user-images.githubusercontent.com/126405148/234249064-bc4d37d0-53ec-4fc3-8547-2c0d6cbc3f6b.png)
+
+
 ![image](https://user-images.githubusercontent.com/126405148/234248233-1560893c-e961-4ffa-b735-1bef5ec4bc40.png)
 
 
